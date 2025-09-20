@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contact-page{
+    margin-top: 60px;
+}
+
+.contact-head{
+    color: white;
+    font-size: 40px;
+    font-family: sans-serif;
+    margin-left: 530px;
+    margin-top: 400px;
+}
+
+.contact-head:hover{
+    color: gold;
+}
+
+.contact-ip{
+    display: flex;
+    flex-direction: column;
+    border: none;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 40px auto;
+}
+
+.same{
+    width: 400px;
+    padding: 10px;
+
+}
+
+.diff
+{
+    height: 100px;
+    width: 400px;
+}
+
+.contact-btn
+{
+    padding: 10px;
+    display: inline-block;
+    width: 150px;
+}

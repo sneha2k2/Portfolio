@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.about{
+    display: flex;
+    border: 2px solid white;
+    margin-top: 90px;
+    width: 800px;
+    height: 350px;
+    margin-left: 230px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px 1px white;
+    animation: abt 3s ease;
+}
+
+@keyframes abt {
+    0%{
+        transform: translate3d(0);
+        opacity: 0;
+    }
+    100%{
+        transform: translate3d(40px);
+        opacity: 1;
+    }
+}
+
+.abt-content{
+    position: relative;
+    right: -77px;
+    top: 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.abt-head{
+    color: white;
+    font-size: 35px;
+    font-weight:500;
+}
+
+.abt-head1{
+    color: gold;
+    font-size: 35px;
+}
+
+.head3{
+    color: white;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.abt-para{
+    color: white;
+    width: 500px;
+    margin-top: 15px;
+    font-size: 17px;
+    line-height: 25px;
+    text-align: justify;
+}
+
+.abt-img{
+    height: 300px;
+    width: 200px;
+    position: relative;
+    top: 23px;
+    left: 30px;
+    /* border: 2px solid gold; */
+    /* box-shadow: 1px 1px 10px 1px gold; */
+    border-radius: 10px;
+}
+
+/* Media Query Starts */
+@media (min-width:320px) and (max-width:480px){
+    .about{
+        display: flex;
+        flex-direction: column;
+        border: 2px solid white;
+        margin-top: 40px;
+        width: 400px;
+        height: 850px;
+        margin-left: 90px;
+    }
+    .abt-img{
+        height: 400px;
+        width: 300px;
+        position: relative;
+        top: 23px;
+        left: 50px;
+        /* border: 2px solid gold; */
+        /* box-shadow: 1px 1px 10px 1px gold; */
+        border-radius: 10px;
+    } 
+    .abt-para{
+        width: 280px;
+        margin-top: 15px;
+        font-size: 20px;
+        line-height: 25px;
+    }
+    .abt-content{
+        position: relative;
+        width: 280px;
+        right: -60px;
+        top: 70px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .abt-head{
+        margin-left: 30px;
+        font-size: 40px;
+        font-weight:500;
+    }
+    .abt-head1{
+        font-size: 40px;
+    }
+    .head3{
+        font-size: 25px;
+        font-weight: 400;
+    }
+    
+}
+
